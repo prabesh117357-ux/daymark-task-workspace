@@ -12,7 +12,7 @@ Requirements: Node.js 20.19+ (or 22.12+) and MongoDB Community Server or an Atla
 4. In `frontend/`, run `npm install` and `npm run dev`.
 5. Open the Vite address, normally `http://localhost:5173`, and create an account.
 
-The Vite development server forwards `/api` requests to port 3000. For a separately hosted frontend, set `VITE_API_URL` to the API origin and `FRONTEND_ORIGIN` in the backend to the exact frontend origin. The frontend origin must use HTTPS in production.
+The Vite development server forwards `/api` requests to port 3001 so this Week 8 API can run alongside the Week 7 backend on port 3000. For a separately hosted frontend, set `VITE_API_URL` to the API origin and `FRONTEND_ORIGIN` in the backend to the exact frontend origin. The frontend origin must use HTTPS in production.
 
 ## Database initialization
 
