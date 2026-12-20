@@ -43,7 +43,7 @@ Daymark-Project-Report.docx   15-page report source
 Daymark-Project-Report.pdf    Exported report
 ```
 
-The report's page 14 lists the two required screenshot filenames and where to insert each image. Save them under `documentation/screenshots/` and replace the shaded image slots in the Word file before exporting the final PDF.
+Page 14 of the report contains two figures for implementation evidence.
 
 ## Security and setup notes
 
